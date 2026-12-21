@@ -1,0 +1,18 @@
+Protein: Human PPARγ
+PDB ID: 5Y2T
+Ligand: Lobeglitazone
+Ligand ID: 8LX
+
+Direct Hydrogen Bonds
+
+SER289 - OBD: 2.636 Å
+HIS323 - OBD: 2.765 Å
+TYR473 - NAB: 2.889 Å
+
+Water-mediated interactions
+
+HOH637 - OBG: 3.088 Å
+HOH681 - N1: 2.786 Å
+HOH739 - N3: 2.970 Å
+
+Software: UCSF ChimeraX
